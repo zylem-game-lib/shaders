@@ -1,6 +1,6 @@
 {
   "name": "@zylem/shaders",
-  "version": "0.8.10",
+  "version": "0.8.11",
   "type": "module",
   "description": "WebGPU-compatible TSL shaders and postprocessing effects for the Zylem game framework.",
   "license": "MIT",
