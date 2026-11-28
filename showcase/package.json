@@ -16,8 +16,8 @@
   "dependencies": {
     "@dimforge/rapier3d-compat": "^0.11.2",
     "@solidjs/router": "^0.14.10",
-    "@zylem/behaviors": "^0.9.3",
-    "@zylem/game-lib": "^0.12.0",
+    "@zylem/behaviors": "^0.9.4",
+    "@zylem/game-lib": "^0.12.1",
     "@zylem/shaders": "link:..",
     "@zylem/ui": "catalog:",
     "howler": "^2.2.4",
