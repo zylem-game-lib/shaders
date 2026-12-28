@@ -7,8 +7,8 @@ settings:
 catalogs:
   default:
     '@zylem/ui':
-      specifier: ^0.9.12
-      version: 0.9.12
+      specifier: ^0.9.15
+      version: 0.9.15
 
 overrides:
   three: 0.188.0
@@ -59,14 +59,14 @@ importers:
         specifier: ^0.9.4
         version: 0.9.4(three@0.188.0)
       '@zylem/game-lib':
-        specifier: ^0.12.16
-        version: 0.12.16(@types/three@0.188.0)(howler@2.2.4)(nanoid@5.1.16)(playcanvas@2.23.3)(three@0.188.0)(valtio@2.3.2)
+        specifier: ^0.12.17
+        version: 0.12.17(@types/three@0.188.0)(howler@2.2.4)(nanoid@5.1.16)(playcanvas@2.23.3)(three@0.188.0)(valtio@2.3.2)
       '@zylem/shaders':
         specifier: link:..
         version: link:..
       '@zylem/ui':
         specifier: 'catalog:'
-        version: 0.9.12(solid-js@1.9.14)
+        version: 0.9.15(solid-js@1.9.14)
       howler:
         specifier: ^2.2.4
         version: 2.2.4
@@ -172,10 +172,6 @@ packages:
     engines: {node: '>=6.9.0'}
     peerDependencies:
       '@babel/core': ^7.0.0-0
-
-  '@babel/runtime@7.29.14':
-    resolution: {integrity: sha512-Y5tqevQaUAZhhj82BpYMNC1ssvLQTVAfwKdm8iy8qwmhvC2/CpcAu8OC+QEtjM7pMk7knx83u1Qj8gzkicyelw==}
-    engines: {node: '>=6.9.0'}
 
   '@babel/runtime@7.29.20':
     resolution: {integrity: sha512-Q7uQeXR2XfuvErVZpkPQR71QDIuQ7jNCDgERD8JWLWyREcNj3MGHnt8DMstJPlCnwx5SwNcDsg7ZB/5GqcW+LQ==}
@@ -1398,11 +1394,11 @@ packages:
     peerDependencies:
       three: 0.188.0
 
-  '@zylem/bridge@0.10.5':
-    resolution: {integrity: sha512-iKxdiBS6ljG8+5tir1DcAEKUXRBjjLU+xdFhF1307wPij/Fm/RX5SXeqDLAXBZnHK/vQZMFO2B2gt4y0IeQVmw==}
+  '@zylem/bridge@0.10.6':
+    resolution: {integrity: sha512-iDrFU9859RBFgBoKb07WIaFBStcRUxrhRcLiW7pI2L6IyWIQfueyzlls+qvIattMukNllB4K6ffb79WVCvwAGw==}
 
-  '@zylem/game-lib@0.12.16':
-    resolution: {integrity: sha512-WsfFNBMBaPX1cdVRG1l4Esu+lNpYDhB7c8sg+ARursOrFM5tUFOZsDkACdy3M9jNzps4pEAFynw8c+XILgGCjQ==}
+  '@zylem/game-lib@0.12.17':
+    resolution: {integrity: sha512-MLC89lZYSHpFPAfwCPy2+zYkKMNk7Fecvc90i1nNluGSGwBmPlKK8+ws6qYSg7BOocqKgscgkqooB5ZQSP4wlg==}
     peerDependencies:
       howler: ^2.2.4
       nanoid: ^5.1.5
@@ -1417,8 +1413,8 @@ packages:
     resolution: {integrity: sha512-FpuBYDfomF+wD8e7kVdPeVkKcjUFxz071W5w4m26qybSFVMVG1Fue0ILVjgAVskJCZvcNuoTNLFT4jJV5MDKPg==}
     engines: {node: '>=20.10.0'}
 
-  '@zylem/ui@0.9.12':
-    resolution: {integrity: sha512-h5ip+/El+PZ4ePwnmmOVFBp1nLO8NalwEt/WuqTRzogkwoll8lffQclcDrNuEAJXG1mOZqx17EZ3WQ+lY4SfOQ==}
+  '@zylem/ui@0.9.15':
+    resolution: {integrity: sha512-HkXYSx/8xXgGwNQ7ux6+FDj5B/xli90qtEvMgOKG6gA2DWxmv0cuBKdmiLxQ1ugHigdMysAWJkwL4xjz4fQxvw==}
     engines: {node: '>=22.12.0', pnpm: '>=10.32.1'}
     peerDependencies:
       solid-js: ^1.9.9
@@ -2153,8 +2149,6 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.7
       '@babel/helper-plugin-utils': 7.29.7
-
-  '@babel/runtime@7.29.14': {}
 
   '@babel/runtime@7.29.20': {}
 
@@ -3003,9 +2997,9 @@ snapshots:
       - '@types/react'
       - react
 
-  '@zylem/bridge@0.10.5': {}
+  '@zylem/bridge@0.10.6': {}
 
-  '@zylem/game-lib@0.12.16(@types/three@0.188.0)(howler@2.2.4)(nanoid@5.1.16)(playcanvas@2.23.3)(three@0.188.0)(valtio@2.3.2)':
+  '@zylem/game-lib@0.12.17(@types/three@0.188.0)(howler@2.2.4)(nanoid@5.1.16)(playcanvas@2.23.3)(three@0.188.0)(valtio@2.3.2)':
     dependencies:
       '@dgreenheck/three-pinata': 2.0.1(three@0.188.0)
       '@pmndrs/sky': 0.6.0(three@0.188.0)
@@ -3014,7 +3008,7 @@ snapshots:
       '@types/howler': 2.2.13
       '@webgpu/types': 0.1.74
       '@zylem/behaviors': 0.9.12(three@0.188.0)
-      '@zylem/bridge': 0.10.5
+      '@zylem/bridge': 0.10.6
       comlink: 4.4.2
       howler: 2.2.4
       idb-keyval: 6.3.0
@@ -3041,7 +3035,7 @@ snapshots:
 
   '@zylem/runtime@0.9.4': {}
 
-  '@zylem/ui@0.9.12(solid-js@1.9.14)':
+  '@zylem/ui@0.9.15(solid-js@1.9.14)':
     dependencies:
       '@kobalte/core': 0.13.14(solid-js@1.9.14)
       '@vanilla-extract/css': 1.21.3
@@ -3296,7 +3290,7 @@ snapshots:
 
   media-query-parser@2.0.2:
     dependencies:
-      '@babel/runtime': 7.29.14
+      '@babel/runtime': 7.29.20
 
   merge-anything@5.1.7:
     dependencies:
