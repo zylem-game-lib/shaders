@@ -2,7 +2,7 @@ packages:
   - 'showcase'
 
 catalog:
-  '@zylem/ui': ^0.9.15
+  '@zylem/ui': ^0.9.16
 
 overrides:
   three: 0.188.0

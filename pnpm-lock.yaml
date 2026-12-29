@@ -7,8 +7,8 @@ settings:
 catalogs:
   default:
     '@zylem/ui':
-      specifier: ^0.9.15
-      version: 0.9.15
+      specifier: ^0.9.16
+      version: 0.9.16
 
 overrides:
   three: 0.188.0
@@ -66,7 +66,7 @@ importers:
         version: link:..
       '@zylem/ui':
         specifier: 'catalog:'
-        version: 0.9.15(solid-js@1.9.14)
+        version: 0.9.16(solid-js@1.9.14)
       howler:
         specifier: ^2.2.4
         version: 2.2.4
@@ -1413,8 +1413,8 @@ packages:
     resolution: {integrity: sha512-FpuBYDfomF+wD8e7kVdPeVkKcjUFxz071W5w4m26qybSFVMVG1Fue0ILVjgAVskJCZvcNuoTNLFT4jJV5MDKPg==}
     engines: {node: '>=20.10.0'}
 
-  '@zylem/ui@0.9.15':
-    resolution: {integrity: sha512-HkXYSx/8xXgGwNQ7ux6+FDj5B/xli90qtEvMgOKG6gA2DWxmv0cuBKdmiLxQ1ugHigdMysAWJkwL4xjz4fQxvw==}
+  '@zylem/ui@0.9.16':
+    resolution: {integrity: sha512-uQiLfRqAywKvZ0ome1+mzmSo2NeshBBrJoWGhSqnncYHwL3fJaJ3nOaPtS40BQfeIehqxpl0qrZHCkG5Q1y88Q==}
     engines: {node: '>=22.12.0', pnpm: '>=10.32.1'}
     peerDependencies:
       solid-js: ^1.9.9
@@ -3035,7 +3035,7 @@ snapshots:
 
   '@zylem/runtime@0.9.4': {}
 
-  '@zylem/ui@0.9.15(solid-js@1.9.14)':
+  '@zylem/ui@0.9.16(solid-js@1.9.14)':
     dependencies:
       '@kobalte/core': 0.13.14(solid-js@1.9.14)
       '@vanilla-extract/css': 1.21.3
